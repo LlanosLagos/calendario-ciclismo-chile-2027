@@ -7,6 +7,17 @@
   },
   "confirmed_2027": [
     {
+      "fecha": "2027-01-06",
+      "fecha_fin": "2027-01-09",
+      "nombre": "Bikepacking Odisea Caleta Cóndor 2027 (Edición 1)",
+      "disciplina": "Gravel",
+      "ubicacion": "Refugio Kurileufu / Osorno - Caleta Cóndor, Región de Los Lagos",
+      "url": "https://www.refugiokurileufu.com/proximos-eventos/odisea-caleta-condor/",
+      "organizador": "Refugio Kurileufu",
+      "estado": "No competitiva · Travesía bikepacking de 4 días hacia Caleta Cóndor (sin podio ni cronometraje)",
+      "no_competitiva": true
+    },
+    {
       "fecha": "2027-01-08",
       "fecha_fin": "2027-01-10",
       "nombre": "6° Desafío de Mar a Cordillera Illapel Verano 2027",
@@ -64,7 +75,8 @@
       "ubicacion": "Valdivia / Entre Lagos / Río Bueno, Los Ríos - Los Lagos",
       "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm400km-vuelta-entre-lagos",
       "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
-      "estado": "Confirmada (421 km; 15 cupos disponibles)"
+      "estado": "No competitiva · Brevet Randonneur ACP 421 km (sin podio; completar dentro del tiempo límite)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-01-15",
@@ -74,7 +86,8 @@
       "ubicacion": "Valdivia - Puerto Varas, Los Ríos - Los Lagos",
       "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm600km-vuelta-puerto-varas",
       "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
-      "estado": "Confirmada (600 km; 15 cupos disponibles)"
+      "estado": "No competitiva · Brevet Randonneur ACP 600 km (sin podio; completar dentro del tiempo límite)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-01-16",
@@ -84,7 +97,8 @@
       "ubicacion": "Valdivia - Lago Ranco, Región de Los Ríos",
       "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm300km-vuelta-al-lago-ranco",
       "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
-      "estado": "Confirmada (301 km; 15 cupos disponibles)"
+      "estado": "No competitiva · Brevet Randonneur ACP 301 km (sin podio; completar dentro del tiempo límite)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-01-16",
@@ -94,7 +108,8 @@
       "ubicacion": "Valdivia / Niebla / Máfil, Región de Los Ríos",
       "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm200km-los-puentes-de-valdivia",
       "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
-      "estado": "Confirmada (200 km; 15 cupos disponibles)"
+      "estado": "No competitiva · Brevet Randonneur ACP 200 km (sin podio; completar dentro del tiempo límite)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-01-16",
@@ -104,7 +119,8 @@
       "ubicacion": "Valdivia, Región de Los Ríos",
       "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-pre-brevet-valdivia",
       "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
-      "estado": "Confirmada (130 km; 15 cupos disponibles)"
+      "estado": "No competitiva · Pre-Brevet Randonneur 130 km (sin podio; formato cicloturista de resistencia)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-01-17",
@@ -187,6 +203,17 @@
       "estado": "Confirmada (entradas disponibles)"
     },
     {
+      "fecha": "2027-01-30",
+      "fecha_fin": "",
+      "nombre": "Everesting Kurileufu 2027 (South of the World)",
+      "disciplina": "XCM",
+      "ubicacion": "Refugio Kurileufu, Región de Los Lagos",
+      "url": "https://kurileufu.sumupstore.com/producto/inscripcion-everesting-south-of-the-world-2027",
+      "organizador": "Refugio Kurileufu / Everesting Challenge SL",
+      "estado": "No competitiva · Desafío oficial de desnivel acumulado (Everesting Challenge SL, sin podio)",
+      "no_competitiva": true
+    },
+    {
       "fecha": "2027-01-31",
       "fecha_fin": "",
       "nombre": "Ramal Contulmo MTB Race 2027 (6ª versión)",
@@ -217,6 +244,28 @@
       "estado": "Confirmada oficial Fedenacich / UCI Clase 1; incluye XCC"
     },
     {
+      "fecha": "2027-02-03",
+      "fecha_fin": "2027-02-07",
+      "nombre": "Desafío Reloncaví 2027",
+      "disciplina": "Gravel",
+      "ubicacion": "Puerto Montt / Estuario del Reloncaví, Región de Los Lagos",
+      "url": "https://www.instagram.com/p/Dc44LvvoWAL/",
+      "organizador": "Movimiento Lluviosos Ciclistas",
+      "estado": "No competitiva · Travesía cicloturista de +260 km en 4 días (recreativa, sin clasificación)",
+      "no_competitiva": true
+    },
+    {
+      "fecha": "2027-02-06",
+      "fecha_fin": "2027-02-07",
+      "nombre": "Brevet Sur - De Mar a Bosque de Quilín (BRM 400K)",
+      "disciplina": "Ruta",
+      "ubicacion": "Valdivia / Bosque de Quilín, Región de Los Ríos",
+      "url": "https://welcu.com/brevet-sur/brevet-400-de-mar-a-bosque-de-quilin",
+      "organizador": "Brevet Sur (@brevet_sur)",
+      "estado": "No competitiva · Brevet Randonneur 400 km (sin podio; completar dentro del tiempo límite)",
+      "no_competitiva": true
+    },
+    {
       "fecha": "2027-02-06",
       "fecha_fin": "2027-02-07",
       "nombre": "Vertical Experience DH Pucón 2027 (2ª edición)",
@@ -225,6 +274,28 @@
       "url": "https://www.novenaexperience.com/#vertical",
       "organizador": "Novena Experience Pucón",
       "estado": "Confirmada (inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-02-10",
+      "fecha_fin": "2027-02-13",
+      "nombre": "Bikepacking Odisea Caleta Cóndor 2027 (Edición 2)",
+      "disciplina": "Gravel",
+      "ubicacion": "Refugio Kurileufu / Osorno - Caleta Cóndor, Región de Los Lagos",
+      "url": "https://www.refugiokurileufu.com/proximos-eventos/odisea-caleta-condor/",
+      "organizador": "Refugio Kurileufu",
+      "estado": "No competitiva · Travesía bikepacking de 4 días hacia Caleta Cóndor (2ª edición verano, sin podio)",
+      "no_competitiva": true
+    },
+    {
+      "fecha": "2027-02-20",
+      "fecha_fin": "",
+      "nombre": "DNC Series Verano 2027 (Desafíos No Competitivos)",
+      "disciplina": "XCM",
+      "ubicacion": "Refugio Kurileufu (Bosque Siempreverde), Región de Los Lagos",
+      "url": "https://www.refugiokurileufu.com/proximos-eventos/",
+      "organizador": "Refugio Kurileufu",
+      "estado": "No competitiva · Encuentro recreativo MTB con navegación GPS y autonomía personal (sin podio)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-02-20",
@@ -257,6 +328,17 @@
       "estado": "Confirmada (inscripciones abiertas)"
     },
     {
+      "fecha": "2027-02-24",
+      "fecha_fin": "2027-02-27",
+      "nombre": "Vuelta Lago Ranco Bikepacking 2027",
+      "disciplina": "Gravel",
+      "ubicacion": "Refugio Kurileufu / Lago Ranco, Los Lagos - Los Ríos",
+      "url": "https://www.refugiokurileufu.com/proximos-eventos/",
+      "organizador": "Refugio Kurileufu",
+      "estado": "No competitiva · Travesía cicloturista/bikepacking de 4 días alrededor del Lago Ranco (sin podio)",
+      "no_competitiva": true
+    },
+    {
       "fecha": "2027-02-28",
       "fecha_fin": "",
       "nombre": "Copa Cascadas Lagos y Cordillera #4",
@@ -275,6 +357,17 @@
       "url": "https://www.transandeschallengepatagonia.com/",
       "organizador": "Transandes Challenge",
       "estado": "Confirmada (por etapas; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-03-04",
+      "fecha_fin": "2027-03-14",
+      "nombre": "Fireflies Patagonia 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Patagonia / Araucanía - Valle Nevado, Chile",
+      "url": "https://www.firefliespatagonia.com/",
+      "organizador": "Fireflies Patagonia",
+      "estado": "No competitiva · Travesía benéfica de ruta a favor de Fundación Vivir Más Feliz (sin podio)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-03-05",
@@ -297,6 +390,17 @@
       "estado": "Confirmada (80K y 120K; inscripciones abiertas)"
     },
     {
+      "fecha": "2027-03-06",
+      "fecha_fin": "2027-03-30",
+      "nombre": "Final Frontier Patagonia 2027",
+      "disciplina": "Gravel",
+      "ubicacion": "Puerto Varas (Los Lagos, Chile) - Ushuaia (Argentina)",
+      "url": "https://www.finalfrontierpatagonia.com/",
+      "organizador": "Final Frontier Patagonia",
+      "estado": "No competitiva · Desafío bikepacking autosuficiente de 3.000 km con partida en Chile (sin podio ni medallas)",
+      "no_competitiva": true
+    },
+    {
       "fecha": "2027-03-07",
       "fecha_fin": "",
       "nombre": "Mountainbike Tour 2027 - Fecha 1",
@@ -315,6 +419,17 @@
       "url": "https://www.uci.org/competition-details/2027/MTB/80664",
       "organizador": "COPACI / Fedenacich (@fdnciclismochile)",
       "estado": "Confirmada oficial Fedenacich / COPACI (Campeonato Panamericano Preolímpico)"
+    },
+    {
+      "fecha": "2027-03-14",
+      "fecha_fin": "",
+      "nombre": "Valle Nevado Fireflies 2027 (Final Climb)",
+      "disciplina": "Ruta",
+      "ubicacion": "Mall Sport - Valle Nevado, Santiago, Región Metropolitana",
+      "url": "https://www.instagram.com/fireflies_patagonia/",
+      "organizador": "Fireflies Patagonia",
+      "estado": "No competitiva · Ascenso masivo benéfico de ruta (+3.000 ciclistas; sin cronometraje competitivo)",
+      "no_competitiva": true
     },
     {
       "fecha": "2027-03-21",
@@ -799,7 +914,8 @@
       "disciplina": "Ruta",
       "mes_habitual": "Febrero - Diciembre",
       "url": "https://www.brevet.cl/",
-      "notas": "brevet.cl solo tiene publicado enero 2027 (Brevet Fest Valdivia: 130K, 200K, 300K, 400K y 600K); resto de fechas 200K-1000K 2027 por publicar."
+      "notas": "No competitiva · brevet.cl solo tiene publicado enero 2027 (Brevet Fest Valdivia: 130K, 200K, 300K, 400K y 600K) y Brevet Sur 400K Quilín (6-7 feb); resto 2027 por publicar.",
+      "no_competitiva": true
     }
   ]
 }
