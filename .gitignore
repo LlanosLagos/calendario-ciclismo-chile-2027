@@ -1,0 +1,5 @@
+*.ps1
+*.xlsx
+~$*
+brand/
+Calendario_Ciclismo_Chile_2027.html

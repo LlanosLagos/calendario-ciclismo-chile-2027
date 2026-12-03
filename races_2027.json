@@ -1,0 +1,805 @@
+{
+  "metadata": {
+    "generated_date": "2026-12-03",
+    "country": "Chile",
+    "year": 2027,
+    "disciplines": ["XCO", "XCM", "Ruta", "Gravel", "DH", "Enduro", "CX"]
+  },
+  "confirmed_2027": [
+    {
+      "fecha": "2027-01-08",
+      "fecha_fin": "2027-01-10",
+      "nombre": "6° Desafío de Mar a Cordillera Illapel Verano 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Canela / Illapel, Región de Coquimbo",
+      "url": "https://www.anfibiotgr.cl/web/desafio-de-mar-a-cordillera-2027/",
+      "organizador": "Ilustre Municipalidad de Illapel / Anfibio",
+      "estado": "Confirmada (3 etapas)"
+    },
+    {
+      "fecha": "2027-01-10",
+      "fecha_fin": "",
+      "nombre": "13º Rally KingKona MTB 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Molina, Región del Maule",
+      "url": "https://www.bikerace.cl/evento?id=3081",
+      "organizador": "Club Deportivo KingKona MTB",
+      "estado": "Confirmada (inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-01-10",
+      "fecha_fin": "",
+      "nombre": "Clásica Curicó - Iloca 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Curicó - Iloca, Región del Maule",
+      "url": "https://www.bicineta.cl/eventos/ruta",
+      "organizador": "Organización local (publicado en Bicineta)",
+      "estado": "Confirmada"
+    },
+    {
+      "fecha": "2027-01-14",
+      "fecha_fin": "2027-01-16",
+      "nombre": "Huilo Huilo Outdoor Experience 2027 - Enduro",
+      "disciplina": "Enduro",
+      "ubicacion": "Reserva Biológica Huilo Huilo, Panguipulli, Región de Los Ríos",
+      "url": "https://huilohuilooutdoorexperience.cl/",
+      "organizador": "Fundación Huilo Huilo",
+      "estado": "Confirmada (inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-01-14",
+      "fecha_fin": "2027-01-16",
+      "nombre": "Huilo Huilo Outdoor Experience 2027 - XCM",
+      "disciplina": "XCM",
+      "ubicacion": "Reserva Biológica Huilo Huilo, Panguipulli, Región de Los Ríos",
+      "url": "https://huilohuilooutdoorexperience.cl/",
+      "organizador": "Fundación Huilo Huilo",
+      "estado": "Confirmada (inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-01-15",
+      "fecha_fin": "2027-01-16",
+      "nombre": "Brevet Fest Valdivia 2027 - BRM 400K Vuelta Entre Lagos",
+      "disciplina": "Ruta",
+      "ubicacion": "Valdivia / Entre Lagos / Río Bueno, Los Ríos - Los Lagos",
+      "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm400km-vuelta-entre-lagos",
+      "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
+      "estado": "Confirmada (421 km; 15 cupos disponibles)"
+    },
+    {
+      "fecha": "2027-01-15",
+      "fecha_fin": "2027-01-16",
+      "nombre": "Brevet Fest Valdivia 2027 - BRM 600K Vuelta Puerto Varas",
+      "disciplina": "Ruta",
+      "ubicacion": "Valdivia - Puerto Varas, Los Ríos - Los Lagos",
+      "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm600km-vuelta-puerto-varas",
+      "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
+      "estado": "Confirmada (600 km; 15 cupos disponibles)"
+    },
+    {
+      "fecha": "2027-01-16",
+      "fecha_fin": "2027-01-17",
+      "nombre": "Brevet Fest Valdivia 2027 - BRM 300K Vuelta al Lago Ranco",
+      "disciplina": "Ruta",
+      "ubicacion": "Valdivia - Lago Ranco, Región de Los Ríos",
+      "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm300km-vuelta-al-lago-ranco",
+      "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
+      "estado": "Confirmada (301 km; 15 cupos disponibles)"
+    },
+    {
+      "fecha": "2027-01-16",
+      "fecha_fin": "",
+      "nombre": "Brevet Fest Valdivia 2027 - BRM 200K Los Puentes de Valdivia",
+      "disciplina": "Ruta",
+      "ubicacion": "Valdivia / Niebla / Máfil, Región de Los Ríos",
+      "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-brm200km-los-puentes-de-valdivia",
+      "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
+      "estado": "Confirmada (200 km; 15 cupos disponibles)"
+    },
+    {
+      "fecha": "2027-01-16",
+      "fecha_fin": "",
+      "nombre": "Brevet Fest Valdivia 2027 - Pre-Brevet 130K Valdivia",
+      "disciplina": "Ruta",
+      "ubicacion": "Valdivia, Región de Los Ríos",
+      "url": "https://www.brevet.cl/eventos/brevet-fest-valdivia-2027-pre-brevet-valdivia",
+      "organizador": "Brevet Chile / Brevet Sur (@brevet_sur)",
+      "estado": "Confirmada (130 km; 15 cupos disponibles)"
+    },
+    {
+      "fecha": "2027-01-17",
+      "fecha_fin": "",
+      "nombre": "Gran Fondo Valle del Elqui 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Coquimbo - Observatorio Mamalluca, Región de Coquimbo",
+      "url": "https://www.granfondovalledeelqui.cl/",
+      "organizador": "Gran Fondo Valle del Elqui",
+      "estado": "Confirmada"
+    },
+    {
+      "fecha": "2027-01-19",
+      "fecha_fin": "2027-01-24",
+      "nombre": "Vuelta Ciclista Maule Centro 2027 (20ª edición)",
+      "disciplina": "Ruta",
+      "ubicacion": "Maule / Talca / Pencahue / Curepto / Vilches, Región del Maule",
+      "url": "https://maulecentro.cl/",
+      "organizador": "Organización Vuelta Maule Centro",
+      "estado": "Confirmada (5 etapas; cierre inscripciones 2027-01-10)"
+    },
+    {
+      "fecha": "2027-01-23",
+      "fecha_fin": "2027-01-24",
+      "nombre": "Conquista Volcán Osorno 2027 (CVO) - Gravel",
+      "disciplina": "Gravel",
+      "ubicacion": "Las Cascadas, Puerto Octay, Región de Los Lagos",
+      "url": "https://welcu.com/conquista-chile/cvo_2027",
+      "organizador": "Conquista Chile (@conquistavolcanosorno)",
+      "estado": "Confirmada (categoría Gravel dentro de CVO 2027)"
+    },
+    {
+      "fecha": "2027-01-23",
+      "fecha_fin": "2027-01-24",
+      "nombre": "Conquista Volcán Osorno 2027 (CVO) - XCM",
+      "disciplina": "XCM",
+      "ubicacion": "Las Cascadas, Puerto Octay, Región de Los Lagos",
+      "url": "https://welcu.com/conquista-chile/cvo_2027",
+      "organizador": "Conquista Chile (@conquistavolcanosorno)",
+      "estado": "Confirmada (incluye Cronoescalada, CVO Kids el 23 y CVO principal el 24)"
+    },
+    {
+      "fecha": "2027-01-23",
+      "fecha_fin": "2027-01-24",
+      "nombre": "Ruta de Los Valles 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Futaleufú, Región de Los Lagos",
+      "url": "https://www.instagram.com/rutalosvallesfutaleufu/",
+      "organizador": "Ruta de los Valles (@rutalosvallesfutaleufu)",
+      "estado": "Confirmada (MTB Maratón / admite Gravel)"
+    },
+    {
+      "fecha": "2027-01-24",
+      "fecha_fin": "",
+      "nombre": "Valdivia MTB Challenge 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Valdivia, Región de Los Ríos",
+      "url": "http://www.valdiviamtbchallenge.cl/",
+      "organizador": "Valdivia MTB Challenge",
+      "estado": "Confirmada (preventa online)"
+    },
+    {
+      "fecha": "2027-01-29",
+      "fecha_fin": "2027-01-31",
+      "nombre": "International Cup XCO - Nevados de Chillán (+ UCI Junior Series)",
+      "disciplina": "XCO",
+      "ubicacion": "Nevados de Chillán, Región de Ñuble",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80445",
+      "organizador": "Club Ciclismo Río Cruces / Fedenacich",
+      "estado": "Confirmada oficial Fedenacich / UCI Clase 1; incluye XCC"
+    },
+    {
+      "fecha": "2027-01-30",
+      "fecha_fin": "2027-01-31",
+      "nombre": "Forest Gravel Race Series - Serie 02: River (Lake to River)",
+      "disciplina": "Gravel",
+      "ubicacion": "Junquillar, San Pedro de la Paz, Región del Biobío",
+      "url": "https://www.forestgravelraceseries.com/event-details/serie-02-river",
+      "organizador": "Forest Gravel Series / Olimpsport SpA",
+      "estado": "Confirmada (entradas disponibles)"
+    },
+    {
+      "fecha": "2027-01-31",
+      "fecha_fin": "",
+      "nombre": "Ramal Contulmo MTB Race 2027 (6ª versión)",
+      "disciplina": "XCO",
+      "ubicacion": "Contulmo, Región del Biobío",
+      "url": "https://guca.cl/att_tickets/public/e/834/ramal-contulmo-mtb-race-2027",
+      "organizador": "Club Ramal Contulmo (@ramal_contulmo_race)",
+      "estado": "Confirmada (formato giros XCO 20/40K; listada también en Gravel)"
+    },
+    {
+      "fecha": "2027-01-31",
+      "fecha_fin": "",
+      "nombre": "Azuda MTB Pichidegua 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Parque Municipal La Torina, Pichidegua, Región de O'Higgins",
+      "url": "https://welcu.com/azuda-mtb/azuda-mtb-pichidegua-27",
+      "organizador": "Azuda MTB",
+      "estado": "Confirmada (entradas disponibles)"
+    },
+    {
+      "fecha": "2027-02-05",
+      "fecha_fin": "2027-02-07",
+      "nombre": "International Cup XCO - Talcahuano by Armada de Chile",
+      "disciplina": "XCO",
+      "ubicacion": "Club Naval de Campo Tumbes, Talcahuano, Región del Biobío",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80468",
+      "organizador": "Olimpsport SpA",
+      "estado": "Confirmada oficial Fedenacich / UCI Clase 1; incluye XCC"
+    },
+    {
+      "fecha": "2027-02-06",
+      "fecha_fin": "2027-02-07",
+      "nombre": "Vertical Experience DH Pucón 2027 (2ª edición)",
+      "disciplina": "DH",
+      "ubicacion": "El Valle Bike Park, Pucón, Región de La Araucanía",
+      "url": "https://www.novenaexperience.com/#vertical",
+      "organizador": "Novena Experience Pucón",
+      "estado": "Confirmada (inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-02-20",
+      "fecha_fin": "",
+      "nombre": "La Vuelta del Puma 2027 - Gravel",
+      "disciplina": "Gravel",
+      "ubicacion": "Corral (Cordillera de la Costa), Región de Los Ríos",
+      "url": "https://guca.cl/att_tickets/public/e/839/la-vuelta-del-pu",
+      "organizador": "Liga Producciones",
+      "estado": "Confirmada (90K y 50K; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-02-20",
+      "fecha_fin": "",
+      "nombre": "La Vuelta del Puma 2027 - XCM",
+      "disciplina": "XCM",
+      "ubicacion": "Corral (Cordillera de la Costa), Región de Los Ríos",
+      "url": "https://guca.cl/att_tickets/public/e/839/la-vuelta-del-pu",
+      "organizador": "Liga Producciones",
+      "estado": "Confirmada (90K y 50K; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-02-21",
+      "fecha_fin": "",
+      "nombre": "Desafío El Vuelo del Pato 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Hualañé, Región del Maule",
+      "url": "https://guca.cl/att_tickets/public/e/822/desafio-el-vuelo-del-pato-2027",
+      "organizador": "El Vuelo del Pato",
+      "estado": "Confirmada (inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-02-28",
+      "fecha_fin": "",
+      "nombre": "Copa Cascadas Lagos y Cordillera #4",
+      "disciplina": "XCM",
+      "ubicacion": "Las Cascadas, Puerto Octay, Región de Los Lagos",
+      "url": "https://www.bicineta.cl/eventos/gravel",
+      "organizador": "PraxiSport",
+      "estado": "Tentativa (listada en Bicineta; enlace PraxiSport da 404)"
+    },
+    {
+      "fecha": "2027-03-03",
+      "fecha_fin": "2027-03-07",
+      "nombre": "Transandes Challenge 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Malalcahuello / Patagonia, Región de La Araucanía",
+      "url": "https://www.transandeschallengepatagonia.com/",
+      "organizador": "Transandes Challenge",
+      "estado": "Confirmada (por etapas; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-03-05",
+      "fecha_fin": "2027-03-07",
+      "nombre": "UCI Continental Series - International Cup XCO Valdivia Bikefest",
+      "disciplina": "XCO",
+      "ubicacion": "Valdivia, Región de Los Ríos",
+      "url": "https://www.uci.org/competition-details/2027/MTB/81081",
+      "organizador": "Club Ciclismo Río Cruces (@valdiviabikefest_)",
+      "estado": "Confirmada oficial Fedenacich / UCI Continental Series + Junior Series + XCC"
+    },
+    {
+      "fecha": "2027-03-06",
+      "fecha_fin": "",
+      "nombre": "Rally Iloca 2027 (4ª versión)",
+      "disciplina": "Gravel",
+      "ubicacion": "Iloca, Licantén, Región del Maule",
+      "url": "https://guca.cl/att_tickets/public/e/854/rally-iloca-2027",
+      "organizador": "Iloca MTB y Gravel",
+      "estado": "Confirmada (80K y 120K; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-03-07",
+      "fecha_fin": "",
+      "nombre": "Mountainbike Tour 2027 - Fecha 1",
+      "disciplina": "XCM",
+      "ubicacion": "Parque Bienestar Pitama, Casablanca, Región de Valparaíso",
+      "url": "https://mountainbiketour.cl/",
+      "organizador": "Demaria Marketing Deportivo",
+      "estado": "Confirmada (incluye Gravel y E-Bike; Welcu muestra Mostazal)"
+    },
+    {
+      "fecha": "2027-03-11",
+      "fecha_fin": "2027-03-14",
+      "nombre": "Campeonato Panamericano MTB 2027 (XCO / XCC / XCR / XCE)",
+      "disciplina": "XCO",
+      "ubicacion": "Valdivia, Región de Los Ríos",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80664",
+      "organizador": "COPACI / Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada oficial Fedenacich / COPACI (Campeonato Panamericano Preolímpico)"
+    },
+    {
+      "fecha": "2027-03-21",
+      "fecha_fin": "",
+      "nombre": "L'Étape Pucón by Tour de France 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Pucón, Región de La Araucanía",
+      "url": "https://pucon.letapeseries.com/",
+      "organizador": "A.S.O. / L'Étape Chile",
+      "estado": "Confirmada (150K, 73K y 30K; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-03-24",
+      "fecha_fin": "2027-03-28",
+      "nombre": "Campeonato Mundial UCI MTB Masters 2027 - DH",
+      "disciplina": "DH",
+      "ubicacion": "Nevados de Chillán, Región de Ñuble",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80662",
+      "organizador": "Ride SRL / Nevados de Chillán / Fedenacich",
+      "estado": "Confirmada oficial Fedenacich / UCI CMM (pista Águila; web oficial indica 25-28 mar)"
+    },
+    {
+      "fecha": "2027-03-24",
+      "fecha_fin": "2027-03-28",
+      "nombre": "Campeonato Mundial UCI MTB Masters 2027 - XCO",
+      "disciplina": "XCO",
+      "ubicacion": "Nevados de Chillán, Región de Ñuble",
+      "url": "https://ucimastersworldchamps.com/",
+      "organizador": "Ride SRL / Nevados de Chillán / Fedenacich",
+      "estado": "Confirmada oficial Fedenacich / UCI CMM (web oficial indica 25-28 mar)"
+    },
+    {
+      "fecha": "2027-04-03",
+      "fecha_fin": "",
+      "nombre": "Gran Fondo Puchuncaví (GFP) 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Puchuncaví, Región de Valparaíso",
+      "url": "https://guca.cl/att_tickets/public/e/756/gfp-2027",
+      "organizador": "Fahrrad Producciones",
+      "estado": "Confirmada en GUCA (TuMeta lista 2027-03-20)"
+    },
+    {
+      "fecha": "2027-04-10",
+      "fecha_fin": "2027-04-11",
+      "nombre": "Forest Gravel Race Series - Serie 03: Wild",
+      "disciplina": "Gravel",
+      "ubicacion": "Saltos del Laja, Cabrero, Región del Biobío",
+      "url": "https://www.forestgravelraceseries.com/event-details/serie-03-wild",
+      "organizador": "Forest Gravel Series / Olimpsport SpA",
+      "estado": "Confirmada"
+    },
+    {
+      "fecha": "2027-04-10",
+      "fecha_fin": "2027-04-17",
+      "nombre": "Del Fuego Gravel Race 2027",
+      "disciplina": "Gravel",
+      "ubicacion": "Puerto Natales / Tierra del Fuego, Región de Magallanes",
+      "url": "https://www.instagram.com/delfuegorace/",
+      "organizador": "Del Fuego Gravel Race (@delfuegorace)",
+      "estado": "Confirmada (ultradistancia 170K / 250K / 1051K)"
+    },
+    {
+      "fecha": "2027-04-10",
+      "fecha_fin": "",
+      "nombre": "Desafío Al Límite (Desafío Maule) 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Talca (hacia la cordillera), Región del Maule",
+      "url": "https://desafiomaule.cl/",
+      "organizador": "Desafío Maule",
+      "estado": "Tentativa (listada en Bicineta; web oficial retorna HTTP 403)"
+    },
+    {
+      "fecha": "2027-04-16",
+      "fecha_fin": "2027-04-18",
+      "nombre": "UCI Mountain Bike Continental Series - Santiago (DHI)",
+      "disciplina": "DH",
+      "ubicacion": "Santiago, Región Metropolitana",
+      "url": "https://www.uci.org/competition-details/2027/MTB/81160",
+      "organizador": "Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada (UCI Continental Series; sede específica por definir)"
+    },
+    {
+      "fecha": "2027-04-18",
+      "fecha_fin": "",
+      "nombre": "Gran Fondo Curacaví 2027 (6ª edición)",
+      "disciplina": "Ruta",
+      "ubicacion": "Curacaví / Casablanca / María Pinto, Región Metropolitana",
+      "url": "https://www.granfondocuracavi.cl/",
+      "organizador": "Epic Rides Chile SpA",
+      "estado": "Confirmada (130K y 80K; inscripciones en Welcu/TuMeta)"
+    },
+    {
+      "fecha": "2027-04-19",
+      "fecha_fin": "2027-04-26",
+      "nombre": "Atacamaspirits Gravel Race 2027",
+      "disciplina": "Gravel",
+      "ubicacion": "Desierto de Atacama, Región de Antofagasta",
+      "url": "https://www.instagram.com/atacamaspiritsgravel/",
+      "organizador": "Atacama Spirits (@atacamaspiritsgravel)",
+      "estado": "Confirmada (ultradistancia)"
+    },
+    {
+      "fecha": "2027-04-24",
+      "fecha_fin": "2027-04-25",
+      "nombre": "Campeonato Nacional MTB XCC / XCO 2027",
+      "disciplina": "XCO",
+      "ubicacion": "Santiago, Región Metropolitana",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80289",
+      "organizador": "Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada oficial Fedenacich (UCI aún muestra fecha anterior 12-14 feb)"
+    },
+    {
+      "fecha": "2027-04-25",
+      "fecha_fin": "",
+      "nombre": "Mountainbike Tour 2027 - Fecha 2",
+      "disciplina": "XCM",
+      "ubicacion": "Por definir (Welcu indica San Francisco de Mostazal)",
+      "url": "https://welcu.com/demaria/mountainbiketour2",
+      "organizador": "Demaria Marketing Deportivo",
+      "estado": "Confirmada fecha (sede por confirmar en mountainbiketour.cl)"
+    },
+    {
+      "fecha": "2027-05-21",
+      "fecha_fin": "2027-05-23",
+      "nombre": "El Atacama Challenger 2027",
+      "disciplina": "XCM",
+      "ubicacion": "San Pedro de Atacama, Región de Antofagasta",
+      "url": "https://welcu.com/malku-amauta-producciones/atacamachallnger2027",
+      "organizador": "Malku Amauta Producciones",
+      "estado": "Confirmada (3 etapas; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-05-30",
+      "fecha_fin": "",
+      "nombre": "Mountainbike Tour 2027 - Fecha 3",
+      "disciplina": "XCM",
+      "ubicacion": "Por definir (Welcu indica San Francisco de Mostazal)",
+      "url": "https://mountainbiketour.cl/",
+      "organizador": "Demaria Marketing Deportivo",
+      "estado": "Tentativa (web oficial indica 30/05; Welcu indica 13/06)"
+    },
+    {
+      "fecha": "2027-07-11",
+      "fecha_fin": "",
+      "nombre": "Mountainbike Tour 2027 - Fecha 4",
+      "disciplina": "XCM",
+      "ubicacion": "Por definir (Welcu indica San Francisco de Mostazal)",
+      "url": "https://mountainbiketour.cl/",
+      "organizador": "Demaria Marketing Deportivo",
+      "estado": "Tentativa (web oficial indica 11/07; Welcu indica 25/07)"
+    },
+    {
+      "fecha": "2027-07-17",
+      "fecha_fin": "2027-07-18",
+      "nombre": "Campeonato Nacional DHI 2027",
+      "disciplina": "DH",
+      "ubicacion": "Licantén, Región del Maule",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80310",
+      "organizador": "Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada (UCI CN)"
+    },
+    {
+      "fecha": "2027-09-05",
+      "fecha_fin": "",
+      "nombre": "Desafío Chile by La Vuelta 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Santa Cruz / Lolol (Valle de Colchagua), Región de O'Higgins",
+      "url": "https://www.lavuelta.es/es/desafio-la-vuelta/desafio-chile",
+      "organizador": "World Centric Group / Unipublic (La Vuelta)",
+      "estado": "Confirmada (90K, 60K y 30K; web oficial: desafiochilebylavuelta.cl)"
+    },
+    {
+      "fecha": "2027-09-10",
+      "fecha_fin": "2027-09-12",
+      "nombre": "Copa Internacional XCO - Santiago",
+      "disciplina": "XCO",
+      "ubicacion": "Parque Padre Hurtado (La Chilenidad), Santiago, RM",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80459",
+      "organizador": "Organización local / Fedenacich",
+      "estado": "Confirmada oficial Fedenacich / UCI Clase 1; incluye XCC"
+    },
+    {
+      "fecha": "2027-09-26",
+      "fecha_fin": "",
+      "nombre": "GFNY Chile 2027",
+      "disciplina": "Ruta",
+      "ubicacion": "Viñedos Veramonte, Casablanca, Región de Valparaíso",
+      "url": "https://chile.gfny.com/",
+      "organizador": "GFNY Chile (@gfnychile)",
+      "estado": "Confirmada"
+    },
+    {
+      "fecha": "2027-10-03",
+      "fecha_fin": "",
+      "nombre": "Mountainbike Tour 2027 - Fecha 5",
+      "disciplina": "XCM",
+      "ubicacion": "Por definir (Welcu indica San Francisco de Mostazal)",
+      "url": "https://welcu.com/demaria/mountainbiketour5",
+      "organizador": "Demaria Marketing Deportivo",
+      "estado": "Confirmada fecha (sede por confirmar en mountainbiketour.cl)"
+    },
+    {
+      "fecha": "2027-10-08",
+      "fecha_fin": "2027-10-10",
+      "nombre": "International Cup XCO - CMPC Angol",
+      "disciplina": "XCO",
+      "ubicacion": "Angol, Región de La Araucanía",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80473",
+      "organizador": "Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada oficial Fedenacich / UCI Clase 1; incluye XCC"
+    },
+    {
+      "fecha": "2027-10-16",
+      "fecha_fin": "",
+      "nombre": "Gran Fondo Matanzas 2027 (4ª edición)",
+      "disciplina": "Ruta",
+      "ubicacion": "Caleta de Matanzas, Navidad, Región de O'Higgins",
+      "url": "https://www.granfondomatanzas.cl/",
+      "organizador": "Gran Fondo Matanzas",
+      "estado": "Confirmada (120K y 80K; Save the Date)"
+    },
+    {
+      "fecha": "2027-10-31",
+      "fecha_fin": "",
+      "nombre": "L'Étape Valdivia by Tour de France 2027 (2ª edición)",
+      "disciplina": "Ruta",
+      "ubicacion": "Niebla - Valdivia, Región de Los Ríos",
+      "url": "https://valdivia.letapeseries.com/",
+      "organizador": "A.S.O. / L'Étape Chile",
+      "estado": "Confirmada (110K, 60K y 30K; pre-registro abierto)"
+    },
+    {
+      "fecha": "2027-11-07",
+      "fecha_fin": "",
+      "nombre": "Mountainbike Tour 2027 - Fecha 6",
+      "disciplina": "XCM",
+      "ubicacion": "Por definir (Welcu indica San Francisco de Mostazal)",
+      "url": "https://mountainbiketour.cl/",
+      "organizador": "Demaria Marketing Deportivo",
+      "estado": "Tentativa (web oficial indica 07/11; Welcu indica 21/11)"
+    },
+    {
+      "fecha": "2027-11-21",
+      "fecha_fin": "",
+      "nombre": "Giro del Lago 2027 (10ª edición)",
+      "disciplina": "Ruta",
+      "ubicacion": "Playa Venado, Puerto Varas, Región de Los Lagos",
+      "url": "https://www.girodellago.cl/",
+      "organizador": "ChileFinisher (@girodellago)",
+      "estado": "Confirmada (163K, 80K y 40K; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-11-21",
+      "fecha_fin": "2027-11-26",
+      "nombre": "Across Andes 2027 (Volcano Edition)",
+      "disciplina": "Gravel",
+      "ubicacion": "Pucón / Araucanía, Región de La Araucanía",
+      "url": "https://acrossandes.cc/",
+      "organizador": "RELIEVECO.CC (@acrossandes)",
+      "estado": "Confirmada (800 km bikepacking; inscripciones abiertas)"
+    },
+    {
+      "fecha": "2027-11-27",
+      "fecha_fin": "2027-11-28",
+      "nombre": "Campeonato Panamericano de Gravel 2027",
+      "disciplina": "Gravel",
+      "ubicacion": "Santiago, Región Metropolitana",
+      "url": "https://www.uci.org/competition-details/2027/GRA/81456",
+      "organizador": "COPACI / Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada (UCI CC; sede específica en Santiago por definir)"
+    },
+    {
+      "fecha": "2027-12-04",
+      "fecha_fin": "2027-12-05",
+      "nombre": "Campeonato Nacional XCM 2027",
+      "disciplina": "XCM",
+      "ubicacion": "Santiago, Región Metropolitana",
+      "url": "https://www.uci.org/competition-details/2027/MTB/80341",
+      "organizador": "Fedenacich (@fdnciclismochile)",
+      "estado": "Confirmada (UCI CN; sede específica en Santiago por definir)"
+    }
+  ],
+  "pending_2027": [
+    {
+      "nombre": "Copa Chile XCO (fechas zonales/nacionales)",
+      "disciplina": "XCO",
+      "mes_habitual": "Julio - Diciembre",
+      "url": "https://fdnciclismochile.cl/",
+      "notas": "Calendario 2027 aún no publicado en Fedenacich / @fdnciclismochile."
+    },
+    {
+      "nombre": "Campeonato Metropolitano XCO (fechas 1-7)",
+      "disciplina": "XCO",
+      "mes_habitual": "Abril - Octubre",
+      "url": "https://www.bicineta.cl/eventos/xco",
+      "notas": "Circuito regional RM; fechas 2027 suelen anunciarse a inicios de año."
+    },
+    {
+      "nombre": "Campeonato Zona Sur XCO",
+      "disciplina": "XCO",
+      "mes_habitual": "Septiembre - Diciembre",
+      "url": "https://www.bicineta.cl/eventos/xco",
+      "notas": "Sedes habituales en Lanco, San José, Osorno, Río Bueno, Valdivia y Panguipulli; sin fechas 2027 aún."
+    },
+    {
+      "nombre": "XCO Series AMT (Araucanía)",
+      "disciplina": "XCO",
+      "mes_habitual": "Octubre - Diciembre",
+      "url": "https://www.bicineta.cl/eventos/xco",
+      "notas": "Sedes habituales en Temuco, Angol, Cherquenco y Renaico; fechas 2027 pendientes."
+    },
+    {
+      "nombre": "XCO O'Higgins / El Noviciado XCO / Copa Everest XCO",
+      "disciplina": "XCO",
+      "mes_habitual": "Abril - Septiembre",
+      "url": "https://www.bicineta.cl/eventos/xco",
+      "notas": "Campeonatos regionales/locales vistos en 2024-2026; sin calendario 2027 publicado aún."
+    },
+    {
+      "nombre": "Copa Chile XCM (fechas zonales/nacionales)",
+      "disciplina": "XCM",
+      "mes_habitual": "Febrero - Diciembre",
+      "url": "https://fdnciclismochile.cl/",
+      "notas": "Sedes habituales: La Serena, Cherquenco, La Ligua, Aconcagua, Ovalle, Cañete, Requínoa, Pucón; pendiente en Fedenacich."
+    },
+    {
+      "nombre": "Race XCM Arica",
+      "disciplina": "XCM",
+      "mes_habitual": "Junio",
+      "url": "https://fdnciclismochile.cl/",
+      "notas": "Proyección tentativa 18-20 junio 2027 en portales externos, aún no figura en calendario UCI 2027."
+    },
+    {
+      "nombre": "Araucanía Mountainbike Tour (AMT XCM)",
+      "disciplina": "XCM",
+      "mes_habitual": "Abril - Noviembre",
+      "url": "https://www.bicineta.cl/eventos/xcm",
+      "notas": "Temuco, Angol, Loncoche y Final; calendario 2027 aún no publicado."
+    },
+    {
+      "nombre": "Campeonato Regional O'Higgins XCM (CRO)",
+      "disciplina": "XCM",
+      "mes_habitual": "Marzo - Noviembre",
+      "url": "https://www.bicineta.cl/eventos/xcm",
+      "notas": "6-7 fechas anuales (incluye Desafío La Gloria y Desafío Los Leones); sin fechas 2027 aún."
+    },
+    {
+      "nombre": "Campeonato Intercomunal Pueblos del Maule XCM",
+      "disciplina": "XCM",
+      "mes_habitual": "Mayo - Diciembre",
+      "url": "https://www.bicineta.cl/eventos/xcm",
+      "notas": "Serial regional del Maule visto en 2025; sin calendario 2027 publicado."
+    },
+    {
+      "nombre": "Raid Nahuelbuta / Copa MTB Aillinco Galvarino / Desafío Las Minas",
+      "disciplina": "XCM",
+      "mes_habitual": "Enero - Octubre",
+      "url": "https://www.bicineta.cl/eventos/xcm",
+      "notas": "Carreras regionales recurrentes (2024-2026) pendientes de confirmación para 2027."
+    },
+    {
+      "nombre": "Campeonato Nacional Ruta (Elite, Menores, Máster) y Copa Chile Ruta",
+      "disciplina": "Ruta",
+      "mes_habitual": "Marzo - Noviembre",
+      "url": "https://fdnciclismochile.cl/",
+      "notas": "Calendario UCI Road Chile 2027 aún vacío; Fedenacich publica fechas al inicio de temporada."
+    },
+    {
+      "nombre": "Grand Prix Lago Ranco (Scotiabank)",
+      "disciplina": "Ruta",
+      "mes_habitual": "Noviembre",
+      "url": "https://www.grandprixlagoranco.cl/",
+      "notas": "Habitualmente primera semana de noviembre; edición 2027 aún no confirmada oficialmente."
+    },
+    {
+      "nombre": "UCI Gran Fondo World Series & UCI Gravel World Series - Lago Ranco",
+      "disciplina": "Ruta",
+      "mes_habitual": "Octubre",
+      "url": "https://ucigranfondoworldseries.com/",
+      "notas": "En 2026 se realizó en oct (Gravel y Gran Fondo); calendarios UCI 2027 de ambas series aún sin fecha en Chile."
+    },
+    {
+      "nombre": "Desafío Bci Subaru - Farellones",
+      "disciplina": "Ruta",
+      "mes_habitual": "Noviembre",
+      "url": "https://www.desafiosubaru.cl/",
+      "notas": "Clásica subida a Farellones/Valle Nevado; fecha 2027 aún no publicada."
+    },
+    {
+      "nombre": "Curicó Tour / Clásicas Curicó / Gran Fondo Nevados de Chillán / Giro de Rigo Chile",
+      "disciplina": "Ruta",
+      "mes_habitual": "Febrero - Noviembre",
+      "url": "https://www.bicineta.cl/eventos/ruta",
+      "notas": "Eventos destacados de 2025-2026 pendientes de fecha oficial 2027."
+    },
+    {
+      "nombre": "Canadela Ruta / Master Climbing Cycles / Clásica Pichidegua / Ruta Tour Maule",
+      "disciplina": "Ruta",
+      "mes_habitual": "Marzo - Diciembre",
+      "url": "https://fdnciclismochile.cl/",
+      "notas": "Circuitos laborales, de escalada y regionales vistos en 2024-2026; sin fechas 2027 publicadas."
+    },
+    {
+      "nombre": "Saga Gravel Race (Paredones)",
+      "disciplina": "Gravel",
+      "mes_habitual": "Septiembre",
+      "url": "https://www.instagram.com/sagagravelrace/",
+      "notas": "@sagagravelrace confirma en Instagram 'Nos vemos el 2027' (regreso tras cancelación 2026); fecha exacta 2027 aún no publicada (web: sagagravel.cc)."
+    },
+    {
+      "nombre": "La Minga Gravel Experience (Puerto Varas)",
+      "disciplina": "Gravel",
+      "mes_habitual": "Octubre - Noviembre",
+      "url": "https://www.bicineta.cl/eventos/gravel",
+      "notas": "Edición 2027 sin fecha confirmada oficialmente."
+    },
+    {
+      "nombre": "Gravel del Cobre / Choike / Antakari / Karukinka / Ultra Maipo / Hiver Coast",
+      "disciplina": "Gravel",
+      "mes_habitual": "Marzo - Diciembre",
+      "url": "https://www.bicineta.cl/eventos/gravel",
+      "notas": "Eventos gravel de 2024-2026 pendientes de confirmación de calendario 2027."
+    },
+    {
+      "nombre": "Red Bull Valparaíso Cerro Abajo",
+      "disciplina": "DH",
+      "mes_habitual": "Febrero - Marzo",
+      "url": "https://www.redbull.com/cl-es/events",
+      "notas": "Edición 2027 aún no publicada en redbull.com/cl-es/events."
+    },
+    {
+      "nombre": "Deache Series / Copa Chile DH (fechas zonales/nacionales)",
+      "disciplina": "DH",
+      "mes_habitual": "Septiembre - Diciembre",
+      "url": "https://deache-series.cl/",
+      "notas": "Sitio oficial y @deacheseries aún muestran únicamente la temporada 2026."
+    },
+    {
+      "nombre": "Montenbaik Enduro Series / Enduro Series Chile",
+      "disciplina": "Enduro",
+      "mes_habitual": "Marzo - Noviembre",
+      "url": "https://montenbaik.com/",
+      "notas": "Sin calendario 2027 publicado en montenbaik.com al 03-12-2026."
+    },
+    {
+      "nombre": "Andes Pacífico",
+      "disciplina": "Enduro",
+      "mes_habitual": "Febrero - Marzo",
+      "url": "https://montenbaik.com/",
+      "notas": "Travesía de enduro cordillera a mar; fecha 2027 por confirmar."
+    },
+    {
+      "nombre": "Campeonato Nacional de Ciclocross (CX)",
+      "disciplina": "CX",
+      "mes_habitual": "Agosto - Septiembre",
+      "url": "https://fdnciclismochile.cl/",
+      "notas": "En 2026 se realizó el 22 de agosto en Parque de la Chilenidad (Lo Barnechea); calendario 2027 aún no publicado en Fedenacich ni UCI al 03-12-2026."
+    },
+    {
+      "nombre": "Campeonato Metropolitano de Ciclocross (CMCX)",
+      "disciplina": "CX",
+      "mes_habitual": "Junio - Agosto",
+      "url": "https://www.instagram.com/cmcxchile/",
+      "notas": "En 2026 tuvo 5 fechas (Curacaví, Peñalolén, Maipú, Cerro Chena y Estadio Curacaví); @cmcxchile aún sin fechas 2027."
+    },
+    {
+      "nombre": "Copa Chile CX / Gran Prix Club Ciclocross Chile (CXCL)",
+      "disciplina": "CX",
+      "mes_habitual": "Abril - Septiembre",
+      "url": "https://www.instagram.com/clubcxcl/",
+      "notas": "Serial nacional/zonal (Quillota, Pudahuel, Curacaví, San Fernando, Biobío, Valdivia); ciclocross.cl / cxcl.cl y @clubcxcl aún sin fechas 2027."
+    },
+    {
+      "nombre": "Radio Rueda Libre CX / GP Salvaocross",
+      "disciplina": "CX",
+      "mes_habitual": "Abril - Agosto",
+      "url": "https://www.instagram.com/radioruedalibre/",
+      "notas": "Fecha clásica del circuito CX chileno vista en 2025; sin convocatoria 2027 publicada aún en @radioruedalibre."
+    },
+    {
+      "nombre": "Brevet Chile / Brevet Sur (calendario feb-dic 2027)",
+      "disciplina": "Ruta",
+      "mes_habitual": "Febrero - Diciembre",
+      "url": "https://www.brevet.cl/",
+      "notas": "brevet.cl solo tiene publicado enero 2027 (Brevet Fest Valdivia: 130K, 200K, 300K, 400K y 600K); resto de fechas 200K-1000K 2027 por publicar."
+    }
+  ]
+}
